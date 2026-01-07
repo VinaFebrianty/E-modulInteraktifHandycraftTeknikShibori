@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest identifier="Course_ID1" version="1.0" 
+       xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+       xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                           http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                           http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+	<metadata>
+		<schema>ADL SCORM</schema>
+		<schemaversion>1.2</schemaversion>
+		<adlcp:location>metadata.xml</adlcp:location> 
+	</metadata>
+	<organizations default="Course_ID1_ORG">
+		<organization identifier="Course_ID1_ORG">
+			<title>Captivate E-Learning Course</title>
+			<item identifier="Course_ID1_SCO" isvisible="true" identifierref="Course_ID1_SCO_RES">
+				<title>Course Object title</title>
+			</item>
+			<metadata>
+				<schema>ADL SCORM</schema>
+				<schemaversion>1.2</schemaversion>
+				<adlcp:location>metadata.xml</adlcp:location> 
+			</metadata>	
+		</organization>
+	</organizations>
+	<resources>
+		<resource identifier="Course_ID1_SCO_RES" type="webcontent" href="index.html" adlcp:scormtype="sco">
+			
+			<metadata>
+				<schema>ADL SCORM</schema>
+				<schemaversion>1.2</schemaversion>
+				<adlcp:location>metadata.xml</adlcp:location> 
+			</metadata>
+			
+			<file href="ar/KeyClick.mp3"/>
+		    <file href="index.html"/>
+			<file href="scormdriver.js"/>
+			<file href="browsersniff.js"/>
+			
+<file href="assets/htmlimages/Answer_checkbox_correct.png"/> 
+<file href="assets/htmlimages/Answer_checkbox_incorrect.png"/> 
+<file href="assets/htmlimages/Answer_radio_correct.png"/> 
+<file href="assets/htmlimages/Answer_radio_incorrect.png"/> 
+<file href="assets/htmlimages/Download_certificate_icon.svg"/> 
+<file href="assets/htmlimages/img_trans.gif"/> 
+<file href="assets/js/project.js"/> 
+<file href="dist/main.chunk.js"/> 
+<file href="dist/main.chunk.js.br"/> 
+<file href="dist/runtime-main.bundle.js"/> 
+<file href="dist/vendors-main.chunk.js"/> 
+<file href="dist/vendors-main.chunk.js.LICENSE.txt"/> 
+<file href="dist/vendors-main.chunk.js.br"/> 
+<file href="dr/01014.svg"/> 
+<file href="dr/01034.png"/> 
+<file href="dr/011153.png"/> 
+<file href="dr/011545.svg"/> 
+<file href="dr/012249.jpg"/> 
+<file href="dr/012887.svg"/> 
+<file href="dr/012907.svg"/> 
+<file href="dr/012975.svg"/> 
+<file href="dr/013837.svg"/> 
+<file href="dr/013880.svg"/> 
+<file href="dr/013923.svg"/> 
+<file href="dr/014009.svg"/> 
+<file href="dr/014052.svg"/> 
+<file href="dr/014415.png"/> 
+<file href="dr/014491.png"/> 
+<file href="dr/015603.svg"/> 
+<file href="dr/016732.jpg"/> 
+<file href="dr/017635.jpg"/> 
+<file href="dr/021771.jpg"/> 
+<file href="dr/022354.png"/> 
+<file href="dr/023972.svg"/> 
+<file href="dr/024259.png"/> 
+<file href="dr/024318.png"/> 
+<file href="dr/024377.png"/> 
+<file href="dr/024436.png"/> 
+<file href="dr/026102.jpg"/> 
+<file href="dr/026104.jpg"/> 
+<file href="dr/026107.jpg"/> 
+<file href="dr/026369.jpg"/> 
+<file href="dr/027710.jpg"/> 
+<file href="dr/027713.jpg"/> 
+<file href="dr/027716.jpg"/> 
+<file href="dr/030065.svg"/> 
+<file href="dr/030076.svg"/> 
+<file href="dr/030543.png"/> 
+<file href="dr/030653.png"/> 
+<file href="dr/030755.svg"/> 
+<file href="dr/030848.png"/> 
+<file href="dr/030851.png"/> 
+<file href="dr/030854.png"/> 
+<file href="dr/032875.jpg"/> 
+<file href="dr/032877.jpg"/> 
+<file href="dr/032880.jpg"/> 
+<file href="dr/032883.jpg"/> 
+<file href="dr/032885.jpg"/> 
+<file href="dr/034021.svg"/> 
+<file href="dr/034920.png"/> 
+<file href="dr/04612.svg"/> 
+<file href="dr/05079.svg"/> 
+<file href="dr/05082.svg"/> 
+<file href="dr/05085.svg"/> 
+<file href="dr/05088.svg"/> 
+<file href="dr/05091.svg"/> 
+<file href="dr/05107.jpg"/> 
+<file href="dr/05110.svg"/> 
+<file href="dr/05113.jpg"/> 
+<file href="dr/0522.svg"/> 
+<file href="dr/05264.png"/> 
+<file href="dr/0538.svg"/> 
+<file href="dr/05959.png"/> 
+<file href="dr/05987.jpg"/> 
+<file href="dr/0613.png"/> 
+<file href="dr/0924.png"/> 
+<file href="dr/0927.jpg"/> 
+<file href="dr/09910.png"/> 
+<file href="dr/09916.png"/> 
+<file href="dr/09922.png"/> 
+<file href="dr/09928.png"/> 
+<file href="dr/09934.png"/> 
+<file href="dr/09940.png"/> 
+<file href="dr/loading.gif"/> 
+<file href="goodbye.html"/> 
+<file href="index.html"/> 
+<file href="pools/243/243.js"/> 
+<file href="project.txt"/> 
+<file href="vr/Vi9907.mp4"/> 
+<file href="vr/Vi9913.mp4"/> 
+<file href="vr/Vi9919.mp4"/> 
+<file href="vr/Vi9925.mp4"/> 
+<file href="vr/Vi9931.mp4"/> 
+<file href="vr/Vi9937.mp4"/> 
+<file href="Utilities.js"/> 
+		</resource>
+	</resources>
+</manifest>
